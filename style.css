@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #074652;
+    font-family: Poppins, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #97c0e4;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #ffffff;
+}
+
+p {
+    margin-top: 20px;
+    color: whitesmoke;
+}
+
+#container{
+    max-width: 40%;
+    margin: auto;
+}
+
+#reset-btn {
+    padding: 6px 10px;
+    background: #bbcd3272;
+    border: 1px solid grey;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#count-a {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 50px;
+}
+
+#count-b {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 50px;
+}
+
+#saveA {
+    margin-top: 30px;
+    padding: 5px 9px;
+    background-color: green;
+    color: white;
+}
+
+#saveB {
+    margin-top: 30px;
+    padding: 5px 9px;
+    background-color: green;
+    color: white;
+}
+
+.team {
+    border: 1px solid grey;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+}
+
+button {
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 3px;
+    background: #d6dd84;
+    color: #000000;
+    font-weight: bold;
+    margin-right: 10px;
+    text-align: center;
+    font-size: large;
+}

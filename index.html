@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Scoreboard</title>
+</head>
+
+<body>
+    <div id="container">
+        <h1> SCOREBOARD</h1>
+        <div class="team">
+            <div>
+                <div>
+                    <h2>Team A</h2>
+                    <h2 id="count-a">0</h2>
+                    <button id="increaseA">+</button>
+                    <button id="decreaseA">-</button>
+                </div>
+                <div>
+                    <button id="saveA">SAVE</button>
+                </div>
+            </div>
+
+            <button id="reset-btn">RESET</button>
+
+            <div>
+                <div>
+                    <h2>Team B</h2>
+                    <h2 id="count-b">0</h2>
+                    <button id="increaseB">+</button>
+                    <button id="decreaseB">-</button>
+                </div>
+                <div>
+                    <button id="saveB">SAVE</button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <p id="lastScoreA">Previous Round Score (Team-A):</p>
+            <p id="lastScoreB">Previous Round Score (Team-B):</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
